@@ -20,7 +20,7 @@
       "id": "MON",
       "nama": "Monitor",
       "ikon": "monitor",
-      "gambar": "https://www.gaincity.com/media/catalog/product/cache/6c6c50d4c233a553cee4f0d7353c6a74/a/c/acer_monitors_ka2-series_ka272_01.png",
+      "gambar": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&fm=jpg&q=80&w=1000",,
       "jumlah": 3,
       "barang": [
         {"kode": "MON-001", "kondisi": "Baik"},
