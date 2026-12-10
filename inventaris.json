@@ -12,7 +12,7 @@
         {"kode": "PC-003", "kondisi": "Rusak Ringan"},
         {"kode": "PC-004", "kondisi": "Baik"},
         {"kode": "PC-005", "kondisi": "Rusak Berat"},
-         {"kode": "PC-006", "kondisi": "Baik"}
+        {"kode": "PC-006", "kondisi": "Baik"}
       ]
     },
     {
