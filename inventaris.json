@@ -5,13 +5,14 @@
       "id": "PC",
       "nama": "Komputer PC",
       "ikon": "computer",
-      "jumlah": 5,
+      "jumlah": 6,
       "barang": [
         {"kode": "PC-001", "kondisi": "Baik"},
         {"kode": "PC-002", "kondisi": "Baik"},
         {"kode": "PC-003", "kondisi": "Rusak Ringan"},
         {"kode": "PC-004", "kondisi": "Baik"},
         {"kode": "PC-005", "kondisi": "Rusak Berat"}
+         {"kode": "PC-006", "kondisi": "Baik"}
       ]
     },
     {
