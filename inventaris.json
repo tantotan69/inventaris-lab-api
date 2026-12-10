@@ -1,0 +1,51 @@
+
+{
+  "kategori": [
+    {
+      "id": "PC",
+      "nama": "Komputer PC",
+      "ikon": "computer",
+      "jumlah": 5,
+      "barang": [
+        {"kode": "PC-001", "kondisi": "Baik"},
+        {"kode": "PC-002", "kondisi": "Baik"},
+        {"kode": "PC-003", "kondisi": "Rusak Ringan"},
+        {"kode": "PC-004", "kondisi": "Baik"},
+        {"kode": "PC-005", "kondisi": "Rusak Berat"}
+      ]
+    },
+    {
+      "id": "MON",
+      "nama": "Monitor",
+      "ikon": "monitor",
+      "jumlah": 3,
+      "barang": [
+        {"kode": "MON-001", "kondisi": "Baik"},
+        {"kode": "MON-002", "kondisi": "Baik"},
+        {"kode": "MON-003", "kondisi": "Rusak Ringan"}
+      ]
+    },
+    {
+      "id": "KEY",
+      "nama": "Keyboard",
+      "ikon": "keyboard",
+      "jumlah": 3,
+      "barang": [
+        {"kode": "KEY-001", "kondisi": "Baik"},
+        {"kode": "KEY-002", "kondisi": "Rusak Ringan"},
+        {"kode": "KEY-003", "kondisi": "Baik"}
+      ]
+    },
+    {
+      "id": "MOU",
+      "nama": "Mouse",
+      "ikon": "mouse",
+      "jumlah": 3,
+      "barang": [
+        {"kode": "MOU-001", "kondisi": "Baik"},
+        {"kode": "MOU-002", "kondisi": "Baik"},
+        {"kode": "MOU-003", "kondisi": "Rusak Berat"}
+      ]
+    }
+  ]
+}
