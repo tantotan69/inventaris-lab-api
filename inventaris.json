@@ -5,7 +5,7 @@
       "id": "PC",
       "nama": "Komputer PC",
       "ikon": "computer",
-      "gambar": "https://images.unsplash.com/photo-1728314167652-dc3c8848dd80?auto=format&fit=crop&fm=jpg&q=80&w=1000",
+      "gambar": "gambar": "https://pconemexico.com.mx/cdn/shop/files/HP_EliteDesk_800_G4_Core_i5_8va._Torre.png?v=1782159968",
       "jumlah": 6,
       "barang": [
         {"kode": "PC-001", "kondisi": "Baik"},
@@ -20,7 +20,7 @@
       "id": "MON",
       "nama": "Monitor",
       "ikon": "monitor",
-      "gambar": "https://images.unsplash.com/photo-1582736317407-371893d9e146?auto=format&fit=crop&fm=jpg&q=80&w=1000",
+      "gambar": "gambar": "https://www.gaincity.com/media/catalog/product/cache/6c6c50d4c233a553cee4f0d7353c6a74/a/c/acer_monitors_ka2-series_ka272_01.png",
       "jumlah": 3,
       "barang": [
         {"kode": "MON-001", "kondisi": "Baik"},
