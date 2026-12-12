@@ -5,7 +5,7 @@
       "id": "PC",
       "nama": "Komputer PC",
       "ikon": "computer",
-      "gambar": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1000&q=80",
+      "gambar": "https://raw.githubusercontent.com/tantotan69/inventaris-lab-api/main/pc-3d.webp",
       "jumlah": 6,
       "barang": [
         {"kode": "PC-001", "kondisi": "Baik"},
